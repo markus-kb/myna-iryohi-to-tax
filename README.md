@@ -1,5 +1,7 @@
 # 医療費 CSV → Excel 変換ツール
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](https://github.com/the-shop/mitnc/blob/main/LICENSE)
+
 マイナポータルから取得した医療費 CSV を、国税庁配布の `iryouhi_form_v3.1.xlsx` に貼り付け可能なタブ区切り形式へ変換するツールです。
 
 ## 前提条件
@@ -70,3 +72,7 @@ npx tsx index.ts > output.tsv
 - 引数なしで実行した場合、カレントディレクトリ内のすべての `.csv` が対象になります。重複ファイルやテスト用 CSV があると二重計上されるため、不要なファイルは削除してください。  
 - 列 J は `YYYY/MM`（例：`2025/02`）形式です。元 CSV に日付（年月日）がなく、年月のみのためです。  
 - 列 I（補填される金額）はデフォルトで `0` です。高額療養費や保険金などで補填がある場合は、Excel 上で手動で修正してください。
+
+## License
+
+MITNC-1.0 (MIT + NO CLAUDE) — see [LICENSE](LICENSE) for details.
